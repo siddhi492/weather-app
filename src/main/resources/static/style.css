@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #dfe9f3, #ffffff);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Search Box */
+.search-box {
+    width: 650px;
+    background: linear-gradient(135deg, #4dbfff, #c250ff);
+    padding: 20px;
+    margin-top: 40px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.search-box input {
+    width: 70%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+}
+
+.search-box button {
+    background: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Weather Card */
+.weather-card {
+    width: 650px;
+    margin-top: 30px;
+    padding: 30px;
+    background: linear-gradient(135deg, #47b3ff, #b329ff);
+    border-radius: 25px;
+    color: white;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.city-name {
+    font-size: 42px;
+    font-weight: 600;
+}
+
+.location-row,
+.date-row {
+    font-size: 18px;
+    opacity: 0.9;
+    margin: 8px 0;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.6);
+    margin: 20px 0;
+}
+
+/* Temperature Row */
+.temp-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.weather-icon {
+    width: 120px;
+}
+
+/* Conditions */
+.condition {
+    font-size: 26px;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.details {
+    margin-top: 20px;
+    text-align: left;
+    line-height: 28px;
+    font-size: 18px;
+}
